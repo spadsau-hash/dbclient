@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Middle of the SQL — Support</title>
+<meta name="description" content="Support and frequently asked questions for Middle of the SQL, the native macOS database client.">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png">
+</head>
+<body><main>
+<header><img src="icon.png" alt=""><div><h1>Middle of the SQL</h1><p class="tag">Native database client for macOS</p></div></header>
+<nav><a href="index.html">Home</a><a href="ssms-alternative-mac.html">vs SSMS</a><a href="dbeaver-alternative-mac.html">vs DBeaver</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h2>Support</h2>
+<p>Questions, bug reports and feature requests: <a href="mailto:ugurlu.apps@outlook.com">ugurlu.apps@outlook.com</a>. Please include the macOS version, the database server type and version, and the exact error text from the Messages pane.</p>
+<div class="card">
+<h3>Frequently asked questions</h3>
+<p><b>Which servers are supported?</b> SQL Server 2016 and later (including Azure SQL), PostgreSQL 12 and later, Oracle 19c / 23ai, MongoDB 6 and later, Elasticsearch 8 / OpenSearch 2, Couchbase 7.</p>
+<p><b>Where are my passwords stored?</b> Only in the macOS Keychain, under the app's own sandbox. Connection profiles (without passwords) are in <code>~/Library/Containers/com.spadsau.dbclient/Data/Library/Application Support/DBClient/</code>.</p>
+<p><b>"Verify full" fails over an SSH tunnel.</b> Through a tunnel the driver connects to 127.0.0.1, so the certificate name cannot match. Use "Verify CA" or "Require".</p>
+<p><b>The Elasticsearch or Couchbase connection says credentials travel unencrypted.</b> The server was reached over plain HTTP. Enable TLS on the server or use an SSH tunnel.</p>
+<p><b>Trial and purchase.</b> Every feature works for 14 days; afterwards a reminder bar appears occasionally. Middle of the SQL › Buy Middle of the SQL Pro… removes it permanently; Restore Purchase recovers it on another Mac.</p>
+</div>
+<div class="lang">
+<h2>Türkçe</h2>
+<p>Soru ve hata bildirimi: <a href="mailto:ugurlu.apps@outlook.com">ugurlu.apps@outlook.com</a>. macOS sürümünü, sunucu türü ve sürümünü ve Mesajlar bölmesindeki hata metnini ekleyin. Parolalar yalnız macOS Anahtar Zinciri'nde tutulur. SSH tüneliyle "Verify full" çalışmaz (sürücü 127.0.0.1'e bağlanır); "Verify CA" ya da "Require" seçin.</p>
+</div>
+<footer>© 2026 Burak Uğurlu</footer>
+</main></body></html>
